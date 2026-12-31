@@ -6,7 +6,15 @@ namespace SmartDevices
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+
+            string ServerIP = Environment.GetEnvironmentVariable("SMART_HOME_SERVER_IP")?? NetConfig.DefaultServerIP;
+            for(int i=0;i<args.Length-1;i++)
+            {
+                if (args[i]=="--server-ip")
+                {
+                    ServerIP = args[i+1];
+                }
+            }
         }
     }
 }
