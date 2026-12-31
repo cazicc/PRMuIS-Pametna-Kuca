@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClientApp/ClientApp.csproj" />
+  <Project Path="CommonBiblioteka/CommonBiblioteka.csproj" />
+  <Project Path="Server/Server.csproj" />
+  <Project Path="SmartDevices/SmartDevices.csproj" />
+</Solution>
