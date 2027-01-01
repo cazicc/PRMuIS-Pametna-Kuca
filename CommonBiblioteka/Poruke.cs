@@ -14,7 +14,7 @@ namespace CommonBiblioteka
         IstekSesije,
         Greska
     }
-    internal class Poruke
+    public class Poruke
     {
         public TipPor Tip { get; set; }
         public string Posiljalac { get; set; } = string.Empty;
